@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Weather forecast application using live weather data."><title>Atmos — Weather</title><link rel="stylesheet" href="style.css"></head><body><main class="shell">
+<header><a class="brand" href="#">atmos<span>.</span></a><span class="header-note">WEATHER, MADE CLEAR</span></header>
+<section class="intro"><p class="eyebrow">YOUR LITTLE WINDOW TO THE WORLD</p><h1>Find your <span>forecast.</span></h1><p>Live conditions and the details that help you plan your day.</p></section>
+<form class="search" id="searchForm"><label class="sr-only" for="locationInput">Search city</label><span>⌕</span><input id="locationInput" type="search" placeholder="Search a city, e.g. Chennai" autocomplete="off" required><button type="submit">Search <span>↗</span></button></form>
+<button id="locationBtn" class="location-btn" type="button">◎ Use my current location</button>
+<p class="status" id="status" role="status">Search for a city to see its current weather.</p>
+<section class="weather-card" id="weatherCard" hidden>
+<div class="weather-top"><div><p class="eyebrow" id="weatherLabel">CURRENT WEATHER</p><h2 id="cityName">—</h2><p id="localTime">—</p></div><div class="weather-icon" id="weatherIcon">☀</div></div>
+<div class="temperature"><strong id="temperature">—</strong><span>°C</span></div><p class="condition" id="condition">—</p>
+<div class="details"><div><span>FEELS LIKE</span><strong id="feels">—</strong></div><div><span>HUMIDITY</span><strong id="humidity">—</strong></div><div><span>WIND SPEED</span><strong id="wind">—</strong></div><div><span>WIND DIRECTION</span><strong id="direction">—</strong></div></div>
+<div class="sun-row"><div><span>☼ SUNRISE</span><strong id="sunrise">—</strong></div><div><span>☾ SUNSET</span><strong id="sunset">—</strong></div></div>
+</section>
+<footer><p>Weather data provided by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>.</p><small>Weather is approximate and may differ from local observations.</small></footer></main><script src="script.js"></script></body></html>
